@@ -59,7 +59,7 @@ body {
       transparent 19px,
       transparent 22px
     ),
-    linear-gradient(90deg, #00fffa, #f0f0f0);
+    linear-gradient(90deg, #66bb6a, #f0f0f0);
 }
 
 .flowers {
@@ -161,165 +161,123 @@ body {
   transform: translate(-50%, -100%);
   width: 8vmin;
   height: 8vmin;
-  background-color: #6bf0ff;
+  background-color: #66bb6a;
   filter: blur(10vmin);
 }
 .flower__leaf {
   position: absolute;
   bottom: 0;
   left: 50%;
-  width: 8vmin;
-  height: 11vmin;
-  border-radius: 51% 49% 47% 53%/44% 45% 55% 69%;
-  background-color: #65e6cc;
-  background-image: linear-gradient(to top, #40bbab, #a7ffee);
+  width: 2.8vmin;
+  height: 13vmin;
+  border-radius: 100% 100% 25% 25%;
+  background: linear-gradient(to top, #d88900 0%, #f6b400 35%, #ffd84a 100%);
   transform-origin: bottom center;
-  opacity: 0.9;
-  box-shadow: inset 0 0 2vmin rgba(255, 255, 255, 0.5);
+  opacity: 1;
+  box-shadow:
+    inset 0 0 1vmin rgba(255,255,255,.35),
+    0 0 .4vmin rgba(255,210,60,.4);
 }
-.flower__leaf--1 {
-  transform: translate(-10%, 1%) rotateY(40deg) rotateX(-50deg);
+.flower__leaf--1{
+  transform: translate(-50%,0) rotate(0deg);
 }
-.flower__leaf--2 {
-  transform: translate(-50%, -4%) rotateX(40deg);
+
+.flower__leaf--2{
+  transform: translate(-50%,0) rotate(22.5deg);
 }
-.flower__leaf--3 {
-  transform: translate(-90%, 0%) rotateY(45deg) rotateX(50deg);
+
+.flower__leaf--3{
+  transform: translate(-50%,0) rotate(45deg);
 }
-.flower__leaf--4 {
-  width: 8vmin;
-  height: 8vmin;
-  transform-origin: bottom left;
-  border-radius: 4vmin 10vmin 4vmin 4vmin;
-  transform: translate(0%, 18%) rotateX(70deg) rotate(-43deg);
-  background-image: linear-gradient(to top, #39c6d6, #a7ffee);
-  z-index: 1;
-  opacity: 0.8;
+
+.flower__leaf--4{
+  transform: translate(-50%,0) rotate(67.5deg);
+}
+
+.flower__leaf--5{
+  transform: translate(-50%,0) rotate(90deg);
+}
+
+.flower__leaf--6{
+  transform: translate(-50%,0) rotate(112.5deg);
+}
+
+.flower__leaf--7{
+  transform: translate(-50%,0) rotate(135deg);
+}
+
+.flower__leaf--8{
+  transform: translate(-50%,0) rotate(157.5deg);
+}
+
+.flower__leaf--9{
+  transform: translate(-50%,0) rotate(180deg);
+}
+
+.flower__leaf--10{
+  transform: translate(-50%,0) rotate(202.5deg);
+}
+
+.flower__leaf--11{
+  transform: translate(-50%,0) rotate(225deg);
+}
+
+.flower__leaf--12{
+  transform: translate(-50%,0) rotate(247.5deg);
+}
+
+.flower__leaf--13{
+  transform: translate(-50%,0) rotate(270deg);
+}
+
+.flower__leaf--14{
+  transform: translate(-50%,0) rotate(292.5deg);
+}
+
+.flower__leaf--15{
+  transform: translate(-50%,0) rotate(315deg);
+}
+
+.flower__leaf--16{
+  transform: translate(-50%,0) rotate(337.5deg);
 }
 .flower__white-circle {
   position: absolute;
-  left: -3.5vmin;
-  top: -3vmin;
-  width: 9vmin;
-  height: 4vmin;
+  left: -3.8vmin;
+  top: -4vmin;
+  width: 7.5vmin;
+  height: 7.5vmin;
   border-radius: 50%;
-  background-color: #fff;
+  background: radial-gradient(circle,
+      #5b3200 0%,
+      #4a2800 45%,
+      #2a1600 80%,
+      #140b00 100%);
+  z-index: 20;
+  box-shadow:
+    inset 0 0 1vmin rgba(255,255,255,.15),
+    0 0 .6vmin rgba(0,0,0,.5);
 }
 .flower__white-circle::after {
   content: "";
   position: absolute;
   left: 50%;
-  top: 45%;
+  top: 50%;
   transform: translate(-50%, -50%);
-  width: 60%;
-  height: 60%;
-  border-radius: inherit;
-  background-image: repeating-linear-gradient(
-      135deg,
-      rgba(0, 0, 0, 0.03) 0px,
-      rgba(0, 0, 0, 0.03) 1px,
-      transparent 1px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      45deg,
-      rgba(0, 0, 0, 0.03) 0px,
-      rgba(0, 0, 0, 0.03) 1px,
-      transparent 1px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      67.5deg,
-      rgba(0, 0, 0, 0.03) 0px,
-      rgba(0, 0, 0, 0.03) 1px,
-      transparent 1px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      135deg,
-      rgba(0, 0, 0, 0.03) 0px,
-      rgba(0, 0, 0, 0.03) 1px,
-      transparent 1px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      45deg,
-      rgba(0, 0, 0, 0.03) 0px,
-      rgba(0, 0, 0, 0.03) 1px,
-      transparent 1px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      112.5deg,
-      rgba(0, 0, 0, 0.03) 0px,
-      rgba(0, 0, 0, 0.03) 1px,
-      transparent 1px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      112.5deg,
-      rgba(0, 0, 0, 0.03) 0px,
-      rgba(0, 0, 0, 0.03) 1px,
-      transparent 1px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      45deg,
-      rgba(0, 0, 0, 0.03) 0px,
-      rgba(0, 0, 0, 0.03) 1px,
-      transparent 1px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      22.5deg,
-      rgba(0, 0, 0, 0.03) 0px,
-      rgba(0, 0, 0, 0.03) 1px,
-      transparent 1px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      45deg,
-      rgba(0, 0, 0, 0.03) 0px,
-      rgba(0, 0, 0, 0.03) 1px,
-      transparent 1px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      22.5deg,
-      rgba(0, 0, 0, 0.03) 0px,
-      rgba(0, 0, 0, 0.03) 1px,
-      transparent 1px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      135deg,
-      rgba(0, 0, 0, 0.03) 0px,
-      rgba(0, 0, 0, 0.03) 1px,
-      transparent 1px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      157.5deg,
-      rgba(0, 0, 0, 0.03) 0px,
-      rgba(0, 0, 0, 0.03) 1px,
-      transparent 1px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      67.5deg,
-      rgba(0, 0, 0, 0.03) 0px,
-      rgba(0, 0, 0, 0.03) 1px,
-      transparent 1px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      67.5deg,
-      rgba(0, 0, 0, 0.03) 0px,
-      rgba(0, 0, 0, 0.03) 1px,
-      transparent 1px,
-      transparent 12px
-    ),
-    linear-gradient(90deg, #ffeb12, #ffce00);
+  width: 88%;
+  height: 88%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at center, rgba(255,255,255,0.12) 0%, transparent 35%),
+    repeating-radial-gradient(
+      circle,
+      #1b0d00 0 0.18vmin,
+      #3a1f00 0.18vmin 0.42vmin,
+      #5b3200 0.42vmin 0.62vmin
+    );
+  box-shadow:
+    inset 0 0 0.4vmin rgba(255,255,255,.15),
+    inset 0 0 1vmin rgba(0,0,0,.45);
 }
 .flower__line {
   height: 55vmin;
@@ -330,7 +288,7 @@ body {
       transparent,
       rgba(255, 255, 255, 0.2)
     ),
-    linear-gradient(to top, transparent 10%, #14757a, #39c6d6);
+    linear-gradient(to top, transparent 10%, #2e7d32, #66bb6a);
   box-shadow: inset 0 0 2px rgba(0, 0, 0, 0.5);
   animation: grow-flower-tree 4s backwards;
 }
@@ -344,7 +302,11 @@ body {
   height: var(--h);
   border-top-right-radius: var(--h);
   border-bottom-left-radius: var(--h);
-  background-image: linear-gradient(to top, rgba(20, 117, 122, 0.4), #39c6d6);
+  background-image: linear-gradient(
+    to top,
+    #2e7d32,
+    #66bb6a
+);
 }
 .flower__line__leaf--1 {
   transform: rotate(70deg) rotateY(30deg);
@@ -389,7 +351,7 @@ body {
   animation: light-ans 4s linear infinite backwards;
 }
 .flower__light:nth-child(odd) {
-  background-color: #23f0ff;
+  background-color: #66bb6a;
 }
 .flower__light--1 {
   left: -2vmin;
@@ -424,7 +386,7 @@ body {
   animation-delay: 3.5s;
 }
 .flower__grass {
-  --c: #159faa;
+  --c: #66bb6a;
   --line-w: 1.5vmin;
   position: absolute;
   bottom: 12vmin;
@@ -593,7 +555,7 @@ body {
 .flower__g-long {
   --w: 2vmin;
   --h: 6vmin;
-  --c: #159faa;
+  --c: #66bb6a;
   position: absolute;
   bottom: 10vmin;
   left: -3vmin;
@@ -640,13 +602,13 @@ body {
   width: 30vmin;
   height: 50vmin;
   border-top-left-radius: 100%;
-  border-left: 2vmin solid #079097;
+  border-left: 2vmin solid #2e7d32;
   background-image: linear-gradient(
     to bottom,
     transparent,
     var(--dark-color) 60%
   );
-  mask-image: linear-gradient(to top, transparent 30%, #079097 60%);
+  mask-image: linear-gradient(to top, transparent 30%, #2e7d32 60%);
 }
 .flower__g-right--1 {
   animation: flower-g-right-ans 2.5s linear infinite;
@@ -703,7 +665,7 @@ body {
   background-image: linear-gradient(
     to top,
     transparent,
-    #079097,
+    #2e7d32,
     transparent 100%
   );
   position: relative;
@@ -793,16 +755,16 @@ body {
       transparent,
       var(--dark-color)
     ),
-    linear-gradient(to bottom right, #159faa 50%, transparent 50%, transparent);
+    linear-gradient(to bottom right, #66bb6a 50%, transparent 50%, transparent);
   -webkit-mask-image: linear-gradient(
     to bottom right,
-    #159faa 50%,
+    #43a047 50%,
     transparent 50%,
     transparent
   );
   mask-image: linear-gradient(
     to bottom right,
-    #159faa 50%,
+    #43a047 50%,
     transparent 50%,
     transparent
   );
@@ -828,8 +790,8 @@ body {
   width: 30vmin;
   height: 50vmin;
   border-top-left-radius: 100%;
-  border-left: 2vmin solid #079097;
-  mask-image: linear-gradient(to top, transparent 25%, #079097 50%);
+  border-left: 2vmin solid #2e7d32;
+  mask-image: linear-gradient(to top, transparent 25%, #2e7d32 50%);
   position: relative;
   z-index: 1;
 }
@@ -846,10 +808,10 @@ body {
       transparent,
       var(--dark-color) 98%
     ),
-    linear-gradient(to bottom right, #23f0ff 45%, transparent 50%, transparent);
+    linear-gradient(to bottom right, #66bb6a 45%, transparent 50%, transparent);
   mask-image: linear-gradient(
     135deg,
-    #159faa 40%,
+    #43a047 40%,
     transparent 50%,
     transparent
   );
@@ -943,7 +905,7 @@ body {
   transform: scale(0.8) rotate(-5deg);
 }
 .long-g--1 .leaf {
-  mask-image: linear-gradient(to top, transparent 40%, #079097 80%) !important;
+  mask-image: linear-gradient(to top, transparent 40%, #2e7d32 80%) !important;
 }
 .long-g--1 .leaf--1 {
   --w: 5vmin;
@@ -960,7 +922,7 @@ body {
 }
 .long-g--2 .leaf,
 .long-g--3 .leaf {
-  mask-image: linear-gradient(to top, transparent 50%, #079097 80%) !important;
+  mask-image: linear-gradient(to top, transparent 50%, #2e7d32 80%) !important;
 }
 .long-g--2 .leaf--1,
 .long-g--3 .leaf--1 {
@@ -972,7 +934,7 @@ body {
   bottom: 0vmin;
 }
 .long-g--3 .leaf {
-  mask-image: linear-gradient(to top, transparent 40%, #079097 80%) !important;
+  mask-image: linear-gradient(to top, transparent 40%, #2e7d32 80%) !important;
 }
 .long-g--4 {
   left: 25vmin;
@@ -981,7 +943,7 @@ body {
   transform: scale(0.6) rotateX(60deg);
 }
 .long-g--4 .leaf {
-  mask-image: linear-gradient(to top, transparent 50%, #079097 80%) !important;
+  mask-image: linear-gradient(to top, transparent 50%, #2e7d32 80%) !important;
 }
 .long-g--5 {
   left: 42vmin;
@@ -1006,7 +968,7 @@ body {
 .long-g .leaf {
   --w: 15vmin;
   --h: 40vmin;
-  --c: #1aaa15;
+  --c: #2e7d32;
   position: absolute;
   bottom: 0;
   width: var(--w);
